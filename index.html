@@ -2,46 +2,49 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<title>منصة صفان - للكليات</title>
+<title>منصة صفان التعليمية | للكليات</title>
 <style>
-body { margin:0; font-family: Arial; background:#f0f6ff; text-align:center; }
-header { background:#007bff; color:white; padding:35px; }
-header h1 { margin:0; font-size:38px; }
-.box { background:white; margin:20px; padding:20px; border-radius:15px; box-shadow:0 0 10px #ccc; }
-.box h2 { color:#007bff; }
-button { background:#007bff; color:white; border:none; padding:12px 25px; font-size:18px; border-radius:10px; }
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:#f0f6ff}
+header{background:linear-gradient(135deg,#007bff,#00c6ff);color:white;padding:40px 20px;text-align:center}
+header h1{margin:0;font-size:40px}
+header p{font-size:20px}
+header button{background:white;color:#007bff;border:none;padding:12px 30px;font-size:18px;border-radius:25px;font-weight:bold}
+.search{margin:-20px auto 20px;background:white;max-width:500px;padding:15px;border-radius:15px;box-shadow:0 5px 15px #ccc}
+.search input{width:75%;padding:10px;border:1px solid #ddd;border-radius:10px;font-size:16px}
+.search button{background:#007bff;color:white;border:none;padding:10px 15px;border-radius:10px}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;padding:10px}
+.card{background:white;width:300px;padding:20px;border-radius:15px;box-shadow:0 0 10px #ddd;text-align:center}
+.card h2{color:#007bff}
+.card button{background:#007bff;color:white;border:none;padding:10px 20px;border-radius:10px;font-size:16px}
+footer{background:#111;color:white;padding:20px;text-align:center;margin-top:20px}
 </style>
 </head>
 <body>
 <header>
-<h1>منصة صفان التعليمية</h1>
-<p>محاضرات - ملخصات - امتحانات للكليات</p>
+<h1>🎓 منصة صفان التعليمية</h1>
+<p>محاضرات - ملخصات - امتحانات - شرح من الصفر للكليات</p>
+<br>
+<button>سجل مجانا الآن</button>
 </header>
 
-<div class="box">
-<h2>📚 المحاضرات</h2>
-<p>محاضرات PDF وفيديوهات شرح</p>
-<button>شوف المحاضرات</button>
+<div class="search">
+<input placeholder="دور على مادة... مثلا محاسبة">
+<button>بحث</button>
 </div>
 
-<div class="box">
-<h2>📝 الملخصات</h2>
-<p>ملخصات مركزة قبل الامتحان</p>
-<button>شوف الملخصات</button>
+<div class="grid">
+<div class="card"><h2>📚 المحاضرات</h2><p>كل محاضرات كليتك PDF وفيديو</p><button>ادخل</button></div>
+<div class="card"><h2>📝 الملخصات</h2><p>ملخصات ليلة الامتحان</p><button>ادخل</button></div>
+<div class="card"><h2>❓ بنك الأسئلة</h2><p>امتحانات السنين اللي فاتت + حلها</p><button>ابدأ</button></div>
+<div class="card"><h2>🎓 كلية تجارة</h2><p>محاسبة - إدارة - اقتصاد</p><button>ادخل</button></div>
+<div class="card"><h2>⚖️ كلية حقوق</h2><p>مدني - جنائي - شريعة</p><button>ادخل</button></div>
+<div class="card"><h2>📖 كلية آداب وتربية</h2><p>عربي - انجليزي - تاريخ</p><button>ادخل</button></div>
 </div>
 
-<div class="box">
-<h2>❓ بنك الأسئلة</h2>
-<p>اسئلة امتحانات السنين اللي فاتت</p>
-<button>ابدأ الحل</button>
-</div>
-
-<div class="box">
-<h2>🎓 الكليات</h2>
-<p>تجارة - حقوق - آداب - تربية - هندسة - طب</p>
-<button>اختار كليتك</button>
-</div>
-
-<p>للتواصل واتساب: 01000000000</p>
+<footer>
+<p>منصة صفان التعليمية - اتعلم صح</p>
+<p>واتساب: 01000000000</p>
+</footer>
 </body>
 </html>
